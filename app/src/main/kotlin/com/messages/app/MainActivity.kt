@@ -107,6 +107,7 @@ fun MessagesAppShell() {
                         onBack = { if (backStack.size > 1) backStack.removeLastOrNull() }
                     )
                 }
+                else -> NavEntry(key) {}
             }
         }
     )

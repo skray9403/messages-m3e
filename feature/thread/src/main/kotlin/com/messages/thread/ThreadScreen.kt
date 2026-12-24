@@ -168,10 +168,11 @@ fun ThreadScreen(
                                             color = if (msg.isOutgoing) tokens.onOutgoingRcsBubble else tokens.onIncomingRcsBubble,
                                             style = MaterialTheme.typography.bodyMedium
                                         )
-                                        if (msg.contentType == MessageContentType.VOICE_NOTE && settings.voiceTranscripts && msg.voiceTranscript != null) {
+                                        val transcript = msg.voiceTranscript
+                                        if (msg.contentType == MessageContentType.VOICE_NOTE && settings.voiceTranscripts && transcript != null) {
                                             Spacer(Modifier.height(6.dp))
                                             Text(
-                                                text = msg.voiceTranscript,
+                                                text = transcript,
                                                 style = MaterialTheme.typography.bodySmall,
                                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                                             )

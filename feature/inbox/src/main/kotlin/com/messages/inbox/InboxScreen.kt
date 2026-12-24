@@ -76,7 +76,7 @@ fun InboxScreen(
         ) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Icon(
-                    imageVector = Icons.Outlined.ChatBubble,
+                    imageVector = Icons.AutoMirrored.Outlined.ChatBubble,
                     contentDescription = null,
                     tint = MaterialTheme.colorScheme.primary
                 )
@@ -168,7 +168,7 @@ fun InboxScreen(
                     }
                     ExtendedFloatingActionButton(
                         onClick = onStartChat,
-                        icon = { Icon(Icons.Outlined.Chat, contentDescription = null) },
+                        icon = { Icon(Icons.AutoMirrored.Outlined.Chat, contentDescription = null) },
                         text = { Text("Start chat") },
                         containerColor = MaterialTheme.colorScheme.primaryContainer,
                         contentColor = MaterialTheme.colorScheme.onPrimaryContainer
@@ -289,7 +289,7 @@ private fun MorphingFabCluster(
                 modifier = Modifier.height(54.dp).padding(horizontal = 18.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                Icon(Icons.Outlined.Chat, contentDescription = "Start chat")
+                Icon(Icons.AutoMirrored.Outlined.Chat, contentDescription = "Start chat")
                 AnimatedVisibility(
                     visible = !scrolledDown,
                     enter = expandHorizontally(spatialSpec) + fadeIn(),
