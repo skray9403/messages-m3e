@@ -5,7 +5,11 @@ plugins {
 
 android {
     namespace = "com.messages.designsystem"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
     defaultConfig { minSdk = 26 }
     buildFeatures { compose = true }
     compileOptions {
